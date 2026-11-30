@@ -64,7 +64,10 @@
     "playground",
     "daisy",
     "countryside",
-    "farm"
+    "farm",
+    "temple",
+    "hindu",
+    "monk"
   ],
   "montagem": {
     "largura": 960,
@@ -77,7 +80,9 @@
   "pasta_banco_local": "%USERPROFILE%\\Pictures\\TikTokBanco",
   "pixabay_bloqueados": [
     "v108078",
+    "v113004",
     "v11721",
+    "v123662",
     "v12801",
     "v13596",
     "v146131",
@@ -88,12 +93,15 @@
     "v287114",
     "v287128",
     "v32945",
+    "v348656",
     "v39292",
     "v39376",
     "v42332",
     "v43238",
     "v43615",
     "v43617",
+    "v442",
+    "v443",
     "v45301",
     "v7558",
     "v7951",
