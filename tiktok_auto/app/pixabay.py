@@ -80,6 +80,10 @@ class Pixabay:
             time.sleep(2 ** t * 2)
         raise RuntimeError("Pixabay indisponível após %d tentativas" % tentativas)
 
+    def video_por_id(self, vid):
+        d = self._get(API_VID, {"id": str(vid)})
+        return d.get("hits", [])
+
     def buscar_videos(self, termo, pagina=1):
         d = self._get(API_VID, {"q": termo, "safesearch": "true", "video_type": "film", "per_page": 50,
                                 "page": pagina, "order": "popular"})

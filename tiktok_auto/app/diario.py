@@ -43,9 +43,29 @@ def duracao(arq):
 
 def clipes_pixabay(api, est, n, usados, cfg, log):
     proib = cfg.get("filtro_tags_proibidas", [])
+    res = []
+    # lista curada (estilo flores): só clipes aprovados um a um
+    if est.get("pixabay_ids"):
+        ids = est["pixabay_ids"][:]
+        random.shuffle(ids)
+        for i in ids:
+            pid = "v%d" % i
+            if pid in usados or pid in cfg.get("pixabay_bloqueados", []):
+                continue
+            try:
+                h = api.video_por_id(i)[0]
+            except Exception as e:
+                log.warning("id %s falhou: %s", i, e)
+                continue
+            v = h["videos"].get("large") or h["videos"].get("medium")
+            res.append({"id": pid, "tipo": "pixabay", "url": v["url"], "duracao": h["duration"],
+                        "pagina": h.get("pageURL"), "autor": h.get("user")})
+            usados.add(pid)
+            if len(res) >= n:
+                break
+        return res
     buscas = est["buscas"][:]
     random.shuffle(buscas)
-    res = []
     for termo in buscas:
         try:
             hits = api.buscar_videos(termo)
