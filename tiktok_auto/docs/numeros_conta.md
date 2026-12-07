@@ -22,3 +22,10 @@
   - o 1º clipe é escolhido entre as imagens do banco da conta, pela imagem de maior contraste e saturação;
   - nunca repete uma abertura já usada.
 - **Banco:** os gatos voltaram para o banco (o melhor vídeo tinha um gato preto na capa).
+
+## Prints de 07/12/2026 (28 dias: 8/11–5/12)
+- 7 dias: 102,3 mil views (+81%), 23,4 mil curtidas, 855 compartilhamentos, 179 comentários; 86,5% do tráfego vem do Para Você.
+- Seguidores: 576 (+504 em 28 dias); 67,7 mil espectadores, todos novos.
+- Público: 66% feminino, 18–24 anos 56%, 25–34 anos 35%, Brasil 98%. Pico de atividade às 19h–20h.
+- Top 28 dias: cosmos "coisas boas me encontram…" 21K; cosmos/lótus "visualize, faça, veja, seja" 15K; capa de aurora 14K; zen "mal interpretada" 10K; clean biblioteca 8,6K. Luxo (veleiro) 869, cosmos de arrozal 320.
+- Decisão: pesos cosmos 4, zen 3, luxo 0,5; manter frases curtas de afirmação; postar ~18h–19h.

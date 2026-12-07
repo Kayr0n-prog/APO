@@ -171,11 +171,11 @@
     "v89066"
   ],
   "pesos_estilo": {
+    "cosmos": 4,
     "zen": 3,
-    "cosmos": 3,
+    "noite": 1,
     "clean": 1,
     "flores": 1,
-    "noite": 1,
-    "luxo": 1
+    "luxo": 0.5
   }
 }
